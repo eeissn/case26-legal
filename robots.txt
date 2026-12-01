@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eeissn.github.io/case26-legal/sitemap.xml

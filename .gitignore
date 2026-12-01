@@ -1,0 +1,11 @@
+.env*
+*.sqlite*
+*.db
+*.dpapi*
+*.key
+*.pem
+*token*
+*secret*
+data/
+work/
+__pycache__/
